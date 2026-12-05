@@ -3837,3 +3837,15 @@ captured_at_utc,line_id,line_name,mode_name,status_severity,status_severity_desc
 2026-12-05T09:14:05+00:00,victoria,Victoria,tube,10,Good Service,,,,
 2026-12-05T09:14:05+00:00,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information,2026-12-05T04:15:00Z,2026-12-05T23:59:00Z
 2026-12-05T09:14:05+00:00,waterloo-city,Waterloo & City,tube,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime,2026-12-05T00:44:13Z,2026-12-05T12:12:48Z
+2026-12-05T18:11:08+00:00,bakerloo,Bakerloo,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,central,Central,tube,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime,2026-12-05T15:29:54Z,2026-12-06T01:29:00Z
+2026-12-05T18:11:08+00:00,circle,Circle,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,district,District,tube,9,Minor Delays,District Line: Minor delays between High Street Kensington and Edgware Road due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime,2026-12-05T18:02:29Z,2026-12-06T01:29:00Z
+2026-12-05T18:11:08+00:00,hammersmith-city,Hammersmith & City,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,jubilee,Jubilee,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,metropolitan,Metropolitan,tube,9,Minor Delays,Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime,2026-12-05T17:46:29Z,2026-12-06T01:29:00Z
+2026-12-05T18:11:08+00:00,northern,Northern,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,piccadilly,Piccadilly,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,victoria,Victoria,tube,10,Good Service,,,,
+2026-12-05T18:11:08+00:00,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information,2026-12-05T04:15:00Z,2026-12-05T23:59:00Z
+2026-12-05T18:11:08+00:00,waterloo-city,Waterloo & City,tube,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime,2026-12-05T00:44:13Z,2026-12-05T21:09:39Z
