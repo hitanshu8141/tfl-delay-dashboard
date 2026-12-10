@@ -3969,3 +3969,14 @@ captured_at_utc,line_id,line_name,mode_name,status_severity,status_severity_desc
 2026-12-09T13:45:12+00:00,piccadilly,Piccadilly,tube,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime,2026-12-09T04:25:38Z,2026-12-09T16:43:26Z
 2026-12-09T13:45:12+00:00,victoria,Victoria,tube,10,Good Service,,,,
 2026-12-09T13:45:12+00:00,waterloo-city,Waterloo & City,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,bakerloo,Bakerloo,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,central,Central,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,circle,Circle,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,district,District,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,hammersmith-city,Hammersmith & City,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,jubilee,Jubilee,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,metropolitan,Metropolitan,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,northern,Northern,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,piccadilly,Piccadilly,tube,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime,2026-12-10T04:23:09Z,2026-12-10T07:39:55Z
+2026-12-10T04:42:52+00:00,victoria,Victoria,tube,10,Good Service,,,,
+2026-12-10T04:42:52+00:00,waterloo-city,Waterloo & City,tube,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime,2026-12-10T00:33:12Z,2026-12-10T07:39:55Z
