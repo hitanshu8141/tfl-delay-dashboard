@@ -4227,3 +4227,14 @@ captured_at_utc,line_id,line_name,mode_name,status_severity,status_severity_desc
 2026-12-18T23:50:49+00:00,piccadilly,Piccadilly,tube,6,Severe Delays,Piccadilly Line: Severe delays between Acton Town and Uxbridge due to lack of unavailability of depot staff. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses.,RealTime,2026-12-18T23:07:31Z,2026-12-19T01:29:00Z
 2026-12-18T23:50:49+00:00,victoria,Victoria,tube,10,Good Service,,,,
 2026-12-18T23:50:49+00:00,waterloo-city,Waterloo & City,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,bakerloo,Bakerloo,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,central,Central,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,circle,Circle,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,district,District,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,hammersmith-city,Hammersmith & City,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,jubilee,Jubilee,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,metropolitan,Metropolitan,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,northern,Northern,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,piccadilly,Piccadilly,tube,6,Severe Delays,Piccadilly Line: Severe delays between Arnos Grove and Cockfosters due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime,2026-12-19T03:56:02Z,2026-12-20T01:29:00Z
+2026-12-19T04:34:21+00:00,victoria,Victoria,tube,10,Good Service,,,,
+2026-12-19T04:34:21+00:00,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information,2026-12-19T04:15:00Z,2026-12-19T23:59:00Z
