@@ -4518,3 +4518,17 @@ captured_at_utc,line_id,line_name,mode_name,status_severity,status_severity_desc
 2026-12-24T08:37:12+00:00,piccadilly,Piccadilly,tube,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z
 2026-12-24T08:37:12+00:00,victoria,Victoria,tube,10,Good Service,,,,
 2026-12-24T08:37:12+00:00,waterloo-city,Waterloo & City,tube,6,Severe Delays,Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses.,RealTime,2026-12-24T06:54:51Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,bakerloo,Bakerloo,tube,10,Good Service,,,,
+2026-12-24T15:55:42+00:00,central,Central,tube,9,Minor Delays,"Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime,2026-12-24T11:53:59Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,central,Central,tube,9,Minor Delays,"Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime,2026-12-24T11:53:59Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,central,Central,tube,9,Minor Delays,"Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime,2026-12-24T11:53:59Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,central,Central,tube,9,Minor Delays,"Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime,2026-12-24T11:53:59Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,circle,Circle,tube,10,Good Service,,,,
+2026-12-24T15:55:42+00:00,district,District,tube,5,Part Closure,"DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",PlannedWork,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,hammersmith-city,Hammersmith & City,tube,10,Good Service,,,,
+2026-12-24T15:55:42+00:00,jubilee,Jubilee,tube,10,Good Service,,,,
+2026-12-24T15:55:42+00:00,metropolitan,Metropolitan,tube,10,Good Service,,,,
+2026-12-24T15:55:42+00:00,northern,Northern,tube,9,Minor Delays,Northern Line: Minor delays between due to an earlier track fire at Morden.,RealTime,2026-12-24T15:53:50Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,piccadilly,Piccadilly,tube,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z
+2026-12-24T15:55:42+00:00,victoria,Victoria,tube,10,Good Service,,,,
+2026-12-24T15:55:42+00:00,waterloo-city,Waterloo & City,tube,6,Severe Delays,Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses.,RealTime,2026-12-24T10:19:39Z,2026-12-25T01:29:00Z
