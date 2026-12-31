@@ -4872,3 +4872,15 @@ captured_at_utc,line_id,line_name,mode_name,status_severity,status_severity_desc
 2026-12-30T23:26:54+00:00,piccadilly,Piccadilly,tube,5,Part Closure,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork,2026-12-26T04:30:00Z,2027-01-04T01:29:00Z
 2026-12-30T23:26:54+00:00,victoria,Victoria,tube,10,Good Service,,,,
 2026-12-30T23:26:54+00:00,waterloo-city,Waterloo & City,tube,10,Good Service,,,,
+2026-12-31T03:49:45+00:00,bakerloo,Bakerloo,tube,20,Service Closed,Bakerloo Line: Service will resume later this morning.,RealTime,2026-12-31T01:13:08Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,central,Central,tube,20,Service Closed,Central Line: Service will resume later this morning.,RealTime,2026-12-31T01:13:14Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,circle,Circle,tube,20,Service Closed,Circle Line: Service will resume later this morning.,RealTime,2026-12-31T01:13:57Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,district,District,tube,20,Service Closed,District Line: Service will resume later this morning.,RealTime,2026-12-31T01:14:04Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,hammersmith-city,Hammersmith & City,tube,20,Service Closed,Hammersmith and City Line: Service will resume later this morning.,RealTime,2026-12-31T01:14:20Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,jubilee,Jubilee,tube,20,Service Closed,Jubilee Line: Service will resume later this morning.,RealTime,2026-12-31T01:14:26Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,metropolitan,Metropolitan,tube,20,Service Closed,Metropolitan Line: Service will resume later this morning.,RealTime,2026-12-31T01:14:34Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,northern,Northern,tube,20,Service Closed,Northern Line: Service will resume later this morning.,RealTime,2026-12-31T01:14:42Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,piccadilly,Piccadilly,tube,5,Part Closure,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork,2026-12-26T04:30:00Z,2027-01-04T01:29:00Z
+2026-12-31T03:49:45+00:00,piccadilly,Piccadilly,tube,20,Service Closed,Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work.,RealTime,2026-12-31T01:21:13Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,victoria,Victoria,tube,20,Service Closed,Victoria Line: Service will resume later this morning.,RealTime,2026-12-31T01:15:31Z,2026-12-31T06:47:56Z
+2026-12-31T03:49:45+00:00,waterloo-city,Waterloo & City,tube,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime,2026-12-31T00:29:28Z,2026-12-31T06:47:56Z
